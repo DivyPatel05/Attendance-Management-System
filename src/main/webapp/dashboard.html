@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+<!-- Top Navbar -->
+<div class="navbar">
+    <div class="nav-left">
+        <h2>Attendance System</h2>
+    </div>
+
+    <div class="nav-right">
+        <a href="login.html" class="logout-btn">Logout</a>
+    </div>
+</div>
+
+<!-- Main Section -->
+<div class="dashboard-container">
+
+    <h1>Welcome Admin</h1>
+    <p>Manage students and attendance easily</p>
+
+    <div class="card-container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <div class="icon">➕</div>
+            <h3>Add Student</h3>
+            <p>Add new student details</p>
+            <a href="AddStudentServlet" class="card-btn">Open</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <div class="icon">📋</div>
+            <h3>View Student</h3>
+            <p>View all students</p>
+            <a href="ViewStudentServlet" class="card-btn">Open</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <div class="icon">✏️</div>
+            <h3>Mark Attendance</h3>
+            <p>Mark attendance easily</p>
+            <a href="MarkAttendanceServlet" class="card-btn">Open</a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>View Attendance</h3>
+            <p>Check attendance records</p>
+            <a href="ViewAttendanceServlet" class="card-btn">Open</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
